@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+}
+
+/* MAIN */
+.app {
+  padding: 30px;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* TITLE */
+h1 {
+  font-weight: 600;
+}
+
+/* CARD */
+.card {
+  margin-top: 20px;
+  padding: 25px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #9333ea, #ec4899);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+}
+
+/* AI BOX */
+.ai-box {
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.08);
+}
+
+/* INPUT ROW */
+.input-row {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.input-row input {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  flex: 1;
+}
+
+.input-row button {
+  background: #22c55e;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+
+/* LIST */
+.list {
+  margin-top: 20px;
+}
+
+/* ITEM */
+.item {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+}
+
+/* RIGHT SIDE */
+.right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.right button {
+  background: red;
+  border: none;
+  border-radius: 8px;
+  padding: 5px 8px;
+  color: white;
+}
